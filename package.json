@@ -12,6 +12,14 @@
     "timeline",
     "composition-api"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CristianCala/vue-gantt-absolute.git"
+  },
+  "homepage": "https://github.com/CristianCala/vue-gantt-absolute#readme",
+  "bugs": {
+    "url": "https://github.com/CristianCala/vue-gantt-absolute/issues"
+  },
   "files": [
     "dist"
   ],

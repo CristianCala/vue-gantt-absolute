@@ -1,0 +1,45 @@
+{
+  "name": "vue-gantt-absolute",
+  "version": "0.1.0",
+  "description": "Librería Gantt libre para Vue 3 (Composition API)",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "vue",
+    "vue3",
+    "gantt",
+    "chart",
+    "timeline",
+    "composition-api"
+  ],
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/vue-gantt-absolute.umd.cjs",
+  "module": "./dist/vue-gantt-absolute.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/vue-gantt-absolute.js",
+      "require": "./dist/vue-gantt-absolute.umd.cjs"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -p tsconfig.build.json && vite build --config vite.lib.config.ts",
+    "preview": "vite preview",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "vue": "^3.3.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "typescript": "^5.4.0",
+    "vite": "^5.2.0",
+    "vue": "^3.4.0",
+    "vue-tsc": "^2.0.0"
+  }
+}

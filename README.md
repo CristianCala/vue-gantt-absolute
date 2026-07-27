@@ -4,6 +4,8 @@ Librería de diagrama de Gantt libre (MIT) para Vue 3 composition API
 
 Estado: **MVP v0.2** — pensada para crecer con la comunidad.
 
+📖 Documentación y playground: https://cristianabsoluto.com/componentes/vue-gantt-absolute
+
 ## Instalación
 
 ```bash
